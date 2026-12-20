@@ -1,5 +1,7 @@
 # Quick Path
 
+![Quick Path — a footage folder turning into an editing timeline](assets/banner.jpg)
+
 **Start a video project by typing its name.** Quick Path is a macOS menu bar app I built for recurring editing jobs. The first part of the project name selects a saved destination and editing app.
 
 ## A day in the edit room
